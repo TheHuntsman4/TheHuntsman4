@@ -32,12 +32,17 @@ Deep learning researcher at **MAITRI-Labs, Amrita Vishwa Vidyapeetham**, working
 
 ## 📄 Papers
 
-| Paper | Venue | In one line |
-|---|---|---|
-| **CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination** · [arXiv](https://arxiv.org/abs/2611.33775) · [Code](https://github.com/Maitri-Labs-Amrita/CHD-Bench) | arXiv 2026 | VLM agents examine 3D CT/MR in 3D Slicer to diagnose 38 CHD types; interactive exams lift macro F1 by up to 20 points. |
-| **Beyond In-Distribution Metrics: A Systematic Out-of-Distribution Evaluation of Congenital Heart Disease Segmentation** · [arXiv](https://arxiv.org/abs/2609.17068) | STACOM @ MICCAI 2026 | On an unseen hospital, nnU-Net drops from 0.77 to 0.51 Dice; SwinUNETR holds 0.67. |
-| **Anatomy-Guided Cross-Modal Transfer of Pretrained Models for CT/MR–Ultrasound Registration** | ASMUS @ MICCAI 2026 | Adapts multiGradICON to ultrasound; kidney registration error falls from 4.92 to 2.07 mm. |
-| **Towards a Generalist Ultrasound via Task-Adaptive Multi-Task Learning** | FMC-UIA, IEEE ISBI 2026 | One model for many ultrasound tasks; 🏅 7th place. |
+<img src="https://img.shields.io/badge/arXiv-2026-B3221E?style=flat-square&labelColor=0E0E0E" alt="arXiv 2026" /> **CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination**<br>
+VLM agents examine 3D CT/MR in 3D Slicer to diagnose 38 CHD types; interactive exams lift macro F1 by up to 20 points. [Paper](https://arxiv.org/abs/2611.33775) · [Code](https://github.com/Maitri-Labs-Amrita/CHD-Bench)
+
+<img src="https://img.shields.io/badge/STACOM-MICCAI_2026-B3221E?style=flat-square&labelColor=0E0E0E" alt="STACOM @ MICCAI 2026" /> **Beyond In-Distribution Metrics: A Systematic Out-of-Distribution Evaluation of Congenital Heart Disease Segmentation**<br>
+On a hospital it never saw, nnU-Net drops from 0.77 to 0.51 Dice while SwinUNETR holds 0.67. [Paper](https://arxiv.org/abs/2609.17068)
+
+<img src="https://img.shields.io/badge/ASMUS-MICCAI_2026-B3221E?style=flat-square&labelColor=0E0E0E" alt="ASMUS @ MICCAI 2026" /> **Anatomy-Guided Cross-Modal Transfer of Pretrained Models for CT/MR–Ultrasound Registration**<br>
+Adapts multiGradICON to ultrasound; kidney registration error falls from 4.92 to 2.07 mm.
+
+<img src="https://img.shields.io/badge/FMC--UIA-ISBI_2026-B3221E?style=flat-square&labelColor=0E0E0E" alt="FMC-UIA challenge, IEEE ISBI 2026" /> **Towards a Generalist Ultrasound via Task-Adaptive Multi-Task Learning**<br>
+One model for many ultrasound tasks; 🏅 7th place in the FMC-UIA challenge.
 
 ---
 
